@@ -1,0 +1,8 @@
+<h1><%= @restaurant.name %></h1>
+
+<h2> Address: <%= @restaurant.address %> </h2>
+
+<h2> Rating: <%= @restaurant.review %>/10 Stars </h2>
+
+<%= link_to 'Back to Main Page', restaurants_path %><br>
+<%= link_to 'Edit Restaurant Listing', edit_restaurant_path(@restaurant) %>

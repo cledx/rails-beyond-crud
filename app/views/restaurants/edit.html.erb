@@ -1,0 +1,9 @@
+<div class="d-flex align-items-center flex-column">
+    <div>
+        <%= render "form" , restaurant: @restaurant %>
+    </div>
+    <div>
+        <%= link_to 'Delete Restaurant?' , restaurant_path(@restaurant), data: {turbo_method: :delete,
+            turbo_confirm: "Are you sure?" } %>
+    </div>
+</div>
