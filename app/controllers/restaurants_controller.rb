@@ -34,7 +34,7 @@ class RestaurantsController < ApplicationController
   private
 
   def restaurant_params
-    params.require(:restaurant).permit(:name, :address, :review)
+    params.require(:restaurant).permit(:name, :address, :rating)
   end
 
   def set_restaurant

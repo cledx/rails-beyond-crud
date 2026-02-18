@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  get "reviews/new"
   get "restaurants/index"
   get "restaurants/create"
   get "restaurants/new"
@@ -19,5 +20,7 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
   # root "posts#index"
 
-  resources :restaurants
+  resources :restaurants do
+    resources :reviews, only: [:new]
+  end
 end
